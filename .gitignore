@@ -1,0 +1,11 @@
+# Mesa source tree and tarball are fetched locally, never committed
+/mesa-26.3.1/
+/mesa-26.3.1.tar.xz
+mesa-*.tar.*
+# Local build/install output and runtime logs
+/build/
+/install/
+*.log
+# Python bytecode
+__pycache__/
+*.pyc
